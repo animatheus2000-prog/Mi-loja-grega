@@ -1,0 +1,191 @@
+
+/* Coluna */
+.col-1{
+    width: 8.33%;
+}
+
+.col-2{
+    width: 16.66%;
+}
+
+.col-3{
+    width: 24.99%;
+}
+
+.col-4{
+    width: 33.32%;
+}
+
+.col-5{
+    width: 41.65%;
+}
+
+.col-6{
+    width: 49.98;
+}
+
+.col-7{
+    width: 58.31%;
+}
+
+.col-8{
+    width: 66.64%;
+}
+
+.col-9{
+    width: 74.97%;
+}
+
+.col-10{
+    width: 83.3%;
+}
+
+.col-11{
+    width: 91.63%;
+}
+
+.col-12{
+    width: 100%;
+}
+
+
+
+
+/* Margin Left */
+.ml-1{
+    margin-left: 8.33%;
+}
+
+.ml-2{
+    margin-left:  16.66%;
+}
+
+.ml-3{
+    margin-left: 24.99%;
+}
+
+.ml-4{
+    margin-left: 33.32%;
+}
+
+.ml-5{
+    margin-left:  41.65%;
+}
+
+.ml-6{
+    margin-left: 49.98;
+}
+
+.ml-7{
+    margin-left:  58.31%;
+}
+
+.ml-8{
+    margin-left:  66.64%;
+}
+
+.ml-9{
+    margin-left:  74.97%;
+}
+
+.ml-10{
+    margin-left:  83.3%;
+}
+
+.ml-11{
+    margin-left:  91.63%;
+}
+.ml-12{
+    margin-left: 100%;
+}
+
+
+
+/* Margin Right */
+.mr-1{
+    margin-right: 8.33%;
+}
+
+.mr-2{
+    margin-right:  16.66%;
+}
+
+.mr-3{
+    margin-right: 24.99%;
+}
+
+.mr-4{
+    margin-right: 33.32%;
+}
+
+.mr-5{
+    margin-right:  41.65%;
+}
+
+.mr-6{
+    margin-right: 49.98;
+}
+
+.mr-7{
+    margin-right:  58.31%;
+}
+
+.mr-8{
+    margin-right:  66.64%;
+}
+
+.mr-9{
+    margin-right:  74.97%;
+}
+
+.mr-10{
+    margin-right:  83.3%;
+}
+
+.mr-11{
+    margin-right:  91.63%;
+}
+.mr-12{
+    margin-right: 100%;
+}
+
+
+
+
+
+/* Texto */
+.esquerda{
+    text-align: left;
+}
+
+.direita{
+    text-align: right;
+}
+
+.centro{
+    text-align: center;
+}
+
+.justificado{
+    text-align: justify;
+}
+
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+a{
+    text-decoration: none;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+/*
+div{
+    border: 2px solid red;
+    height: 200px;
+}
+*/
